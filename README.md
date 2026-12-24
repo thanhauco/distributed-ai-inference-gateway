@@ -9,6 +9,7 @@ breakers and failover, and exports metrics, traces and correlated logs.
 ![Architecture](docs/media/architecture.png)
 
 ▶ **[Watch the 2-minute motion-graphics walkthrough](docs/media/architecture-walkthrough.mp4)**
+(also: [the first cut with handwritten lettering](docs/media/architecture-walkthrough-handwritten.mp4))
 (source in [`video/`](video/))
 
 ## Why a gateway?
